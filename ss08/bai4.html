@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html{
+        height: 100vh;
+    }
+    .header{
+        display: flex;
+        height: 50px;
+        background-color: rgba(0, 0, 0, 0.8);
+        padding: 10px;
+        color: white;
+        align-items: center;
+        justify-content:space-between ;
+    }
+    nav>a{
+        color: white;
+        margin: 10px;
+        text-decoration: none;
+    }
+    .first{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(60, 58, 59, 0.8);
+        color: gray;
+        font-size: 50px;
+    }
+    .box{
+        height: 50px;
+        background-color: rgba(60, 58, 59, 0.5) ;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    @media screen and (min-width:1024px) {
+        .first{
+            width: 100%;
+            height: calc(70vh - 50px);
+        }
+        .second{
+            width: 100%;
+            height: calc(30vh - 50px);
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .box{
+            width: calc(50% - 20px);
+        }
+        .large{
+            width: calc(100% - 20px);
+        }
+    }
+    @media screen and (max-width:1023px) {
+        .first{
+            width: 100%;
+            height: calc(70vh - 50px);
+        }
+        .second{
+            width: 100%;
+            height: calc(30vh - 50px);
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .box{
+            width: calc(100% - 20px);
+        }
+        
+    }
+</style>
+<body>
+    <header class="header">
+        <div>Logo</div>
+        <nav>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <div class="first">
+            1200 x 400
+        </div>
+        <div class="second">
+            <div class="box">Giới thiệu 1</div>
+            <div class="box">Giới thiệu 2</div>
+            <div class="box large">Giới thiệu 3</div>
+        </div>
+    </main>
+</body>
+</html>

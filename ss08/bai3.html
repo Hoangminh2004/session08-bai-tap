@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .box{
+        height: 50px;
+        background-color: black;
+        color: white;
+        padding: 10px;
+    }
+    @media screen and (min-width:1024px) {
+        .footer{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .box{
+            width:50%;
+        }
+    }
+    @media screen and (max-width:767px) {
+        .footer{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .box{
+            width: 100%;
+        }
+    }
+</style>
+<body>
+    <footer class="footer">
+        <div class="box">Thông tin 1</div>
+        <div class="box">Thông tin 2</div>
+        <div class="box">Thông tin 3</div>
+        <div class="box">Thông tin 4</div>
+    </footer>
+</body>
+</html>

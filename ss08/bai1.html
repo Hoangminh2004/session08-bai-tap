@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .main{
+        width: 100%;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+    .box{
+        display: flex;
+        background-color: aqua;
+        align-items: center;
+        justify-content: center;
+    }
+    @media screen and (min-width: 1024px) {
+        .box{
+            height: 50px;
+            width: calc(50% - 10px);
+        }
+        .large{
+            width: calc(100% - 10px);
+        }
+    }
+    @media screen and (max-width: 767px) {
+        .box{
+            height: 50px;
+            width: calc(100% - 10px);
+        }
+    }
+</style>
+<body>
+    <div class="main">
+        <div class="box">Khối 1</div>
+        <div class="box">Khối 2</div>
+        <div class="box large">Khối 3</div>
+    </div>
+</body>
+</html>
